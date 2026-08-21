@@ -1,3 +1,5 @@
+
+
 ## Fuel Delivery Optimization (OR problem)
 
 ### Overview
@@ -12,7 +14,7 @@ optimal routes. The challenge incorporates elements of the Traveling Salesman Pr
 >-  Go to the Excel file **"coordonnée GPS et type camion.xlsx"** to have an overview about the dataset.
 
 ### Problem Statement
-The goal is to determine the optimal routes for the fleet of trucks to deliver fuel to the service, satisfying the following constraints:
+The goal is to determine the optimal routes for the fleet of trucks to deliver fuel to the service stations, satisfying the following constraints:
 - Each truck has a maximum capacity of fuel it can carry
 - Each service station has a specific demand for fuel (no more).
 
